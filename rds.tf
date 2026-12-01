@@ -5,7 +5,7 @@ module "db" {
 
   engine            = "mysql"
   engine_version    = "8.0"
-  instance_class    = "db.t3a.large"
+  instance_class    = "db.t3.micro"
   allocated_storage = 5
 
   db_name  = "dev22"
